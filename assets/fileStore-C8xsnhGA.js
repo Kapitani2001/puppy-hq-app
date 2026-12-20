@@ -1,0 +1,1 @@
+export{b as linkFile}from"./App-DZ1xeOsD.js";
