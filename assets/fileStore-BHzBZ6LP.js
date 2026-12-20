@@ -1,0 +1,1 @@
+export{C as linkFile}from"./App-_OKvTreg.js";
